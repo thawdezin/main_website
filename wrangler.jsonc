@@ -3,6 +3,11 @@
   "name": "thawdezin-com",
   "compatibility_date": "2026-10-13",
   "workers_dev": true,
+  "routes": [
+    { "pattern": "thawdezin.com/apps", "zone_name": "thawdezin.com" },
+    { "pattern": "thawdezin.com/apps.html", "zone_name": "thawdezin.com" },
+    { "pattern": "thawdezin.com/apps.json", "zone_name": "thawdezin.com" }
+  ],
   "assets": {
     "directory": "."
   }
