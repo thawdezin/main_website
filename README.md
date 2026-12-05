@@ -65,3 +65,12 @@ with a URL for the current platform. An empty array disables house ads.
 Edit `ads.json` to change the inventory. After a Netlify deploy, Flutter clients
 can use the remote icon URL with their own banner, native, or full-screen
 layout. The app should handle an unavailable feed or image gracefully.
+
+### App directory
+
+`/apps` is the static catalog. Mobile and web clients can GET
+`https://thawdezin.com/apps.json` for the full JSON array. Each entry has
+`id`, `name`, `tagline`, `icon`, and `platforms`. The optional
+`playstore` and `appstore` fields are present only for listed platforms.
+When adding or changing an app, update the homepage carousel, `apps.html`,
+and `apps.json` together.

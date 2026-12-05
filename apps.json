@@ -1,0 +1,146 @@
+[
+  {
+    "id": "dd-bitepu-ybs-bus",
+    "name": "DD BitePu",
+    "tagline": "Yangon YBS bus companion",
+    "icon": "https://thawdezin.com/assets/app-icons/dd-bitepu-android.webp",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "playstore": "https://play.google.com/store/apps/details?id=com.thawdezin.bus_nexus_rader",
+    "appstore": "https://apps.apple.com/us/app/id6755322013"
+  },
+  {
+    "id": "daily-eucharist",
+    "name": "Daily Eucharist Myanmar",
+    "tagline": "Daily faith companion",
+    "icon": "https://thawdezin.com/assets/app-icons/daily-eucharist-android.webp",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "playstore": "https://play.google.com/store/apps/details?id=com.cbcm.dailyeucharist",
+    "appstore": "https://apps.apple.com/us/app/id6827158488"
+  },
+  {
+    "id": "hsu-crypto",
+    "name": "Hsu Crypto",
+    "tagline": "Cryptocurrency tools",
+    "icon": "https://thawdezin.com/assets/app-icons/hsu-crypto-android.webp",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "playstore": "https://play.google.com/store/apps/details?id=app.thawdezin.cryptocurrency",
+    "appstore": "https://apps.apple.com/us/app/id6778843461"
+  },
+  {
+    "id": "dd-life-vault",
+    "name": "DD Life Vault",
+    "tagline": "Personal vault",
+    "icon": "https://thawdezin.com/assets/app-icons/dd-life-vault-android.webp",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "playstore": "https://play.google.com/store/apps/details?id=com.thawdezin.ddlifevault",
+    "appstore": "https://apps.apple.com/us/app/id6774111429"
+  },
+  {
+    "id": "burmaland",
+    "name": "Burmaland",
+    "tagline": "Myanmar culture companion",
+    "icon": "https://thawdezin.com/assets/app-icons/burmaland-android.webp",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "playstore": "https://play.google.com/store/apps/details?id=com.thawdezin.burmaland",
+    "appstore": "https://apps.apple.com/us/app/id6765511020"
+  },
+  {
+    "id": "burma-dictionary",
+    "name": "Burma – Myanmar Dictionary",
+    "tagline": "Offline word discovery",
+    "icon": "https://thawdezin.com/assets/app-icons/burma-dictionary-android.webp",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "playstore": "https://play.google.com/store/apps/details?id=com.thawdezin.burmese_dictionary",
+    "appstore": "https://apps.apple.com/us/app/id6755807756"
+  },
+  {
+    "id": "islam-burma-muslim",
+    "name": "Islam: Burma Muslim",
+    "tagline": "Community faith app",
+    "icon": "https://thawdezin.com/assets/app-icons/islam-burma-muslim-android.webp",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "playstore": "https://play.google.com/store/apps/details?id=com.thawdezin.israfil",
+    "appstore": "https://apps.apple.com/us/app/id6755348373"
+  },
+  {
+    "id": "roerar",
+    "name": "Roerar",
+    "tagline": "Reference",
+    "icon": "https://thawdezin.com/assets/app-icons/roerar-ios.webp",
+    "platforms": [
+      "ios"
+    ],
+    "appstore": "https://apps.apple.com/us/app/id6808868334"
+  },
+  {
+    "id": "burma-lumbini",
+    "name": "Burma Lumbini",
+    "tagline": "Burmese Buddhism in Myanmar",
+    "icon": "https://thawdezin.com/assets/app-icons/burma-lumbini-ios.webp",
+    "platforms": [
+      "ios"
+    ],
+    "appstore": "https://apps.apple.com/us/app/id6759958421"
+  },
+  {
+    "id": "lan-pya-taryar",
+    "name": "Lan Pya Taryar",
+    "tagline": "Myanmar Catholic App",
+    "icon": "https://thawdezin.com/assets/app-icons/lan-pya-taryar-ios.webp",
+    "platforms": [
+      "ios"
+    ],
+    "appstore": "https://apps.apple.com/us/app/id6757194728"
+  },
+  {
+    "id": "dd-bitepu-lite",
+    "name": "DD BitePu Lite",
+    "tagline": "Lite YBS bus companion",
+    "icon": "https://thawdezin.com/assets/app-icons/dd-bitepu-lite-android.webp",
+    "platforms": [
+      "android"
+    ],
+    "playstore": "https://play.google.com/store/apps/details?id=app.thawdezin.ddbitepu"
+  },
+  {
+    "id": "tarot-mystique",
+    "name": "Tarot Mystique",
+    "tagline": "Tarot readings",
+    "icon": "https://thawdezin.com/assets/app-icons/tarot-mystique-android.webp",
+    "platforms": [
+      "android"
+    ],
+    "playstore": "https://play.google.com/store/apps/details?id=com.thawdezin.tarot_mystique"
+  },
+  {
+    "id": "frowser",
+    "name": "Frowser",
+    "tagline": "Mobile browser",
+    "icon": "https://thawdezin.com/assets/app-icons/frowser-android.webp",
+    "platforms": [
+      "android"
+    ],
+    "playstore": "https://play.google.com/store/apps/details?id=com.thawdezin.frowser"
+  }
+]
