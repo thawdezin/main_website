@@ -13,10 +13,11 @@ Useful facts:
 ## Site
 
 - [Homepage](https://thawdezin.com/): portfolio, featured DD BitePu app, all 13 published apps, the official Daily Eucharist Myanmar commission, known-author trust statement, story, expertise, support summary and contact.
-- [DD BitePu YBS app guide](https://thawdezin.com/ybs.html): routes, stops, YPS balance and Yangon travel questions, with FAQ structured data.
-- [Yangon bus app guide](https://thawdezin.com/yangon-bus-app.html): companion page for Yangon bus app and go-anywhere searches.
-- [Burmaland / Burmese chess](https://thawdezin.com/burmese-chess.html): mobile and desktop download links, version 1.0.1.
-- [Support the work](https://thawdezin.com/donate.html): optional tips — KBZ Pay, Wave Pay, AYA Pay, CB Pay and Citizens Pay, plus USDT on TRON (TRC-20) with Solana, Cardano and XRP in a secondary tab.
+- [DD BitePu YBS app guide](https://thawdezin.com/ybs): routes, stops, YPS balance and Yangon travel questions, with FAQ structured data.
+- [Yangon bus app guide](https://thawdezin.com/yangon-bus-app): companion page for Yangon bus app and go-anywhere searches.
+- [Burmaland / Burmese chess](https://thawdezin.com/burmese-chess): mobile and desktop download links, version 1.0.1.
+- [Published apps](https://thawdezin.com/apps) and [app catalog JSON](https://thawdezin.com/apps.json).
+- [Support the work](https://thawdezin.com/donate): optional tips — KBZ Pay, Wave Pay, AYA Pay, CB Pay and Citizens Pay, plus USDT on TRON (TRC-20) with Solana, Cardano and XRP in a secondary tab.
 
 ## Profiles
 

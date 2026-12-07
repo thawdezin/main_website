@@ -7,27 +7,25 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://thawdezin.com/ybs.html</loc>
+    <loc>https://thawdezin.com/ybs</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thawdezin.com/yangon-bus-app.html</loc>
+    <loc>https://thawdezin.com/yangon-bus-app</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thawdezin.com/burmese-chess.html</loc>
+    <loc>https://thawdezin.com/burmese-chess</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thawdezin.com/donate.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <loc>https://thawdezin.com/apps</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
 </urlset>
